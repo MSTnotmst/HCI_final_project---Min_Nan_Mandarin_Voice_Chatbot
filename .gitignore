@@ -1,0 +1,54 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+.eggs/
+dist/
+build/
+.installed.cfg
+MANIFEST
+
+# ===== 虛擬環境 =====
+.env
+.envrc
+.venv
+venv/
+env/
+ENV/
+
+# ===== 測試 / 覆蓋率 =====
+.pytest_cache/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+.tox/
+.nox/
+nosetests.xml
+
+# ===== 型別檢查 =====
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+.pytype/
+
+# ===== 專案專用 =====
+model_cache/
+outputs/
+uploads/
+
+# ===== 作業系統 =====
+.DS_Store
+Thumbs.db
+
+# ===== IDE =====
+.vscode/
+.idea/
+.ruff_cache/
+
+# ===== Jupyter =====
+.ipynb_checkpoints
